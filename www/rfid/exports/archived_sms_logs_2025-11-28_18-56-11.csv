@@ -1,0 +1,11 @@
+"SMS Log ID","Sent Date","Sent Time","Student ID","Student Name","Grade Level",Grade,Section,"Phone Number","SMS Message",Status,"Error Message","Message ID",Provider
+169,2025-11-28,18:51:36,73,"dsafsd adfasdfsa",Elementary,"Grade 6","Section A",09434123412,"Good day! 
+
+dsafsd, has EXITED Holy Family Academy at 6:51 PM. 
+
+- Holy Family Academy",Failed,"SMS Gateway not connected or unreachable - Please check gateway connection",,gateway
+170,2025-11-28,18:51:59,73,"dsafsd adfasdfsa",Elementary,"Grade 6","Section A",09434123412,"Good day! 
+
+dsafsd, has RE-ENTERED Holy Family Academy at 6:51 PM. 
+
+- Holy Family Academy",Failed,"SMS Gateway not connected or unreachable - Please check gateway connection",,gateway

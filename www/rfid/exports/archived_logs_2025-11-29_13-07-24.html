@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Archived Graduated Students Report</title>
+    <style>
+        @page {
+            margin: 1.5cm 1cm;
+            size: A4 portrait;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 9pt;
+            line-height: 1.3;
+            color: #333;
+            padding: 15px;
+            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact;
+        }
+        
+        .print-header {
+            text-align: center;
+            padding: 15px;
+            background: linear-gradient(135deg, #2E6B3D 0%, #1a4d2e 100%);
+            color: white;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        
+        .print-header h1 {
+            font-size: 18pt;
+            color: white;
+            margin: 5px 0;
+            font-weight: bold;
+        }
+        
+        .print-header h2 {
+            font-size: 12pt;
+            color: rgba(255,255,255,0.95);
+            margin: 3px 0;
+            font-weight: 600;
+        }
+        
+        .print-header p {
+            font-size: 9pt;
+            color: rgba(255,255,255,0.85);
+            margin: 3px 0;
+        }
+        
+        .print-stats {
+            display: table;
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 12px;
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            page-break-inside: avoid;
+        }
+        
+        .print-stat-item {
+            display: table-cell;
+            text-align: center;
+            width: 33.33%;
+            border-right: 1px solid #e5e7eb;
+        }
+        
+        .print-stat-item:last-child {
+            border-right: none;
+        }
+        
+        .print-stat-value {
+            font-size: 16pt;
+            font-weight: bold;
+            color: #2E6B3D;
+            margin-bottom: 3px;
+            display: block;
+        }
+        
+        .print-stat-label {
+            font-size: 7.5pt;
+            color: #6b7280;
+            text-transform: uppercase;
+        }
+        
+        h3 {
+            font-size: 12pt;
+            color: #1f2937;
+            margin: 15px 0 10px 0;
+            font-weight: bold;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 7pt;
+            margin-bottom: 15px;
+            page-break-inside: auto;
+        }
+        
+        thead {
+            display: table-header-group;
+        }
+        
+        tbody {
+            display: table-row-group;
+        }
+        
+        tr {
+            page-break-inside: avoid;
+            page-break-after: auto;
+        }
+        
+        th {
+            background-color: #2E6B3D;
+            color: white;
+            padding: 8px 5px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #1a4d2e;
+        }
+        
+        td {
+            padding: 6px 5px;
+            border: 1px solid #ccc;
+            text-align: left;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        
+        .print-footer {
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 2px solid #e5e7eb;
+            text-align: center;
+            font-size: 7pt;
+            color: #6b7280;
+            page-break-inside: avoid;
+        }
+        
+        .print-footer p {
+            margin: 3px 0;
+        }
+        
+        @media print {
+            body {
+                padding: 10px;
+            }
+            .print-header {
+                page-break-after: avoid;
+            }
+            .print-stats {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+        <div class="print-header">
+            <img src="http://localhost:81/rfid/assets/images/MOLY.png" style="width: 70px; height: 70px; border-radius: 50%; background: white; padding: 5px; border: 2px solid rgba(255,255,255,0.3);" />
+            <h1>Holy Family Academy</h1>
+            <h2>Archived Graduated Students Report</h2>
+            <p>RFID-Based Student Tracking System</p>
+        </div>
+        <div class="print-stats">
+            <div class="print-stat-item">
+                <span class="print-stat-value">1</span>
+                <span class="print-stat-label">Archived Students</span>
+            </div>
+            <div class="print-stat-item">
+                <span class="print-stat-value">26</span>
+                <span class="print-stat-label">Total Entry Logs</span>
+            </div>
+            <div class="print-stat-item">
+                <span class="print-stat-value">5</span>
+                <span class="print-stat-label">Total SMS Logs</span>
+            </div>
+        </div>
+        <h3>📋 Student Summary</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 5%;">#</th>
+                    <th style="width: 12%;">Student ID</th>
+                    <th style="width: 20%;">Name</th>
+                    <th style="width: 10%;">Grade/Section</th>
+                    <th style="width: 8%;">Entry Days</th>
+                    <th style="width: 8%;">SMS Count</th>
+                    <th style="width: 37%;">Entry Summary (Unique Days by Year)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center;">1</td>
+                    <td style="text-align: center;">110 - HF</td>
+                    <td>Wanz Oxales Gregorio Jr</td>
+                    <td style="text-align: center;">Grade 12 - Section H</td>
+                    <td style="text-align: center; font-weight: bold;">7</td>
+                    <td style="text-align: center;">5</td>
+                    <td style="font-size: 6.5pt;">2025: 7 days</td>
+                </tr>
+            </tbody>
+        </table>
+        <div style="page-break-before: always;"></div>
+        <h3>📱 SMS Logs Details</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 5%;">#</th>
+                    <th style="width: 10%;">Date</th>
+                    <th style="width: 8%;">Time</th>
+                    <th style="width: 15%;">Student Name</th>
+                    <th style="width: 12%;">Phone</th>
+                    <th style="width: 30%;">Message</th>
+                    <th style="width: 8%;">Status</th>
+                    <th style="width: 12%;">Provider</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td style="text-align: center;">1</td>
+                        <td style="text-align: center;">2025-11-28</td>
+                        <td style="text-align: center;">18:25:08</td>
+                        <td>Wanz Gregorio</td>
+                        <td style="text-align: center;">09063143328</td>
+                        <td style="font-size: 6.5pt;">Good day! 
+
+Wanz, has RE-ENTERED Holy Family Aca...</td>
+                        <td style="text-align: center; color: #dc2626; font-weight: bold;">Failed</td>
+                        <td style="text-align: center;">gateway</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center;">2</td>
+                        <td style="text-align: center;">2025-11-28</td>
+                        <td style="text-align: center;">18:24:54</td>
+                        <td>Wanz Gregorio</td>
+                        <td style="text-align: center;">09063143328</td>
+                        <td style="font-size: 6.5pt;">Good day! 
+
+Wanz, has EXITED Holy Family Academy...</td>
+                        <td style="text-align: center; color: #dc2626; font-weight: bold;">Failed</td>
+                        <td style="text-align: center;">gateway</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center;">3</td>
+                        <td style="text-align: center;">2025-11-20</td>
+                        <td style="text-align: center;">15:04:15</td>
+                        <td>Wanz Gregorio</td>
+                        <td style="text-align: center;">09063143328</td>
+                        <td style="font-size: 6.5pt;">Good day! 
+
+MarkJustine, has EXITED Holy Family ...</td>
+                        <td style="text-align: center; color: #059669; font-weight: bold;">Sent</td>
+                        <td style="text-align: center;">gateway</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center;">4</td>
+                        <td style="text-align: center;">2025-11-20</td>
+                        <td style="text-align: center;">14:58:31</td>
+                        <td>Wanz Gregorio</td>
+                        <td style="text-align: center;">09063143328</td>
+                        <td style="font-size: 6.5pt;">Good day! 
+
+MarkJustine, has ENTERED Holy Family...</td>
+                        <td style="text-align: center; color: #059669; font-weight: bold;">Sent</td>
+                        <td style="text-align: center;">gateway</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center;">5</td>
+                        <td style="text-align: center;">2025-11-19</td>
+                        <td style="text-align: center;">15:20:02</td>
+                        <td>Wanz Gregorio</td>
+                        <td style="text-align: center;">09063143328</td>
+                        <td style="font-size: 6.5pt;">Good day! 
+
+MarkJustine, has EXITED Holy Family ...</td>
+                        <td style="text-align: center; color: #059669; font-weight: bold;">Sent</td>
+                        <td style="text-align: center;">gateway</td>
+                    </tr>
+            </tbody>
+        </table>
+        <div class="print-footer">
+            <p><strong>Generated on:</strong> November 29, 2025 01:07 PM</p>
+            <p><strong>Holy Family Academy</strong> | RFID-Based Student Tracking System</p>
+            <p style="font-size: 6pt; color: #999; margin-top: 5px;">This is a computer-generated report. All information is based on archived student data.</p>
+        </div>
+    </body>
+</html>

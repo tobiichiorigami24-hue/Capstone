@@ -1,0 +1,53 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="UTF-8"><meta name="ProgId" content="Excel.Sheet"><style>table { border-collapse: collapse; }th { background-color: #2E7D32; color: white; font-weight: bold; text-align: center; padding: 8px; border: 1px solid #000; }td { padding: 5px; border: 1px solid #ccc; }.sheet-title { font-size: 16px; font-weight: bold; margin-top: 20px; margin-bottom: 10px; background-color: #e0e0e0; padding: 5px; }</style></head><body><div class="sheet-title">Student Summary</div><table><tr><th>Student ID</th><th>RFID Code</th><th>First Name</th><th>Middle Name</th><th>Last Name</th><th>Suffix</th><th>Full Name</th><th>Student IDs</th><th>Grade Level</th><th>Grade</th><th>Section</th><th>School Year</th><th>Guardian First Name</th><th>Guardian Middle Name</th><th>Guardian Last Name</th><th>Guardian Suffix</th><th>Guardian Full Name</th><th>Guardian Relationship</th><th>Guardian Contact</th><th>Graduation Year</th><th>Graduation Date</th><th>Archived At</th><th>Total Entry Logs</th><th>Total SMS Logs</th></tr><tr><td>80</td><td>1062771486</td><td>Benedict</td><td></td><td>Boco</td><td></td><td>Benedict  Boco</td><td>99 - HF</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td></td><td>Balagbag</td><td></td><td>Boco</td><td></td><td>Balagbag  Boco</td><td>Other</td><td>09687902917</td><td>2025</td><td>2025-11-30</td><td>2025-11-30 16:15:40</td><td>6</td><td>13</td></tr></table><div class="sheet-title">Entry Summary</div><table><tr><th>Student ID</th><th>Student Name</th><th>Entry Summary (Unique Days by Year)</th></tr><tr><td>80</td><td>Benedict  Boco</td><td>2025: 1 day</td></tr></table><div class="sheet-title">SMS Logs</div><table><tr><th>SMS Log ID</th><th>Sent Date</th><th>Sent Time</th><th>Student ID</th><th>Student Name</th><th>Grade Level</th><th>Grade</th><th>Section</th><th>Phone Number</th><th>SMS Message</th><th>Status</th><th>Error Message</th><th>Message ID</th><th>Provider</th></tr><tr><td>208</td><td>2025-11-30</td><td>16:08:59</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 4:08 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>205</td><td>2025-11-30</td><td>16:06:55</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has RE-ENTERED Holy Family Academy at 4:06 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>204</td><td>2025-11-30</td><td>16:06:54</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 4:06 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>201</td><td>2025-11-30</td><td>15:52:52</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has RE-ENTERED Holy Family Academy at 3:52 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>200</td><td>2025-11-30</td><td>15:52:21</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 3:52 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>199</td><td>2025-11-30</td><td>15:51:47</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has RE-ENTERED Holy Family Academy at 3:51 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>198</td><td>2025-11-30</td><td>15:41:41</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 3:41 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>196</td><td>2025-11-30</td><td>15:31:37</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has RE-ENTERED Holy Family Academy at 3:31 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>195</td><td>2025-11-30</td><td>15:27:02</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 3:26 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>194</td><td>2025-11-30</td><td>15:26:30</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has RE-ENTERED Holy Family Academy at 3:26 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>192</td><td>2025-11-30</td><td>15:26:09</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 3:25 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>191</td><td>2025-11-30</td><td>15:25:55</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has RE-ENTERED Holy Family Academy at 3:25 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr><tr><td>190</td><td>2025-11-30</td><td>15:23:59</td><td>80</td><td>Benedict Boco</td><td>Senior High School</td><td>Grade 12</td><td>Section G</td><td>09687902917</td><td>Good day! 
+
+Benedict, has EXITED Holy Family Academy at 3:23 PM. 
+
+- Holy Family Academy</td><td>Failed</td><td>SMS Gateway not connected or unreachable - Please check gateway connection</td><td></td><td>gateway</td></tr></table></body></html>

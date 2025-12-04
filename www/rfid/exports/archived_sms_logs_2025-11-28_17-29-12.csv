@@ -1,0 +1,11 @@
+ID,"Student ID","Student Name","Grade Level",Grade,Section,"Phone Number",Message,Status,"Error Message","Message ID","Sent At",Provider
+161,71,"Makr sandfasdfasd",Elementary,"Grade 6","Section A",09354302103,"Good day! 
+
+Makr, has EXITED Holy Family Academy at 3:07 PM. 
+
+- Holy Family Academy",Sent,,,"2025-11-26 15:07:57",gateway
+162,71,"Makr sandfasdfasd",Elementary,"Grade 6","Section A",09354302103,"Good day! 
+
+Makr, has ENTERED Holy Family Academy at 3:09 PM. 
+
+- Holy Family Academy",Sent,,,"2025-11-26 15:09:55",gateway
